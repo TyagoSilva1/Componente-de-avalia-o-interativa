@@ -1,0 +1,124 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Overpass', sans-serif;
+}
+
+body {
+  background: #141519;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* CARD PRINCIPAL */
+.card {
+  width: 340px;
+  background: linear-gradient(180deg, #232a34 0%, #181e27 100%);
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+/* ICON */
+.icon {
+  width: 45px;
+  height: 45px;
+  background: #262f38;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  color: #fc7614;
+}
+
+/* TEXTOS */
+h2 {
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+p {
+  color: #969fad;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* RATING */
+.rating {
+  display: flex;
+  justify-content: space-between;
+  margin: 24px 0;
+}
+
+.rating button {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  background: #262f38;
+  color: #7c8798;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.rating button:hover {
+  background: #fc7614;
+  color: white;
+}
+
+.rating button.selected {
+  background: #7c8798;
+  color: white;
+}
+
+/* BOTÃO */
+.submit {
+  width: 100%;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: #fc7614;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.submit:hover {
+  background: white;
+  color: #fc7614;
+}
+
+/* THANK YOU */
+.result {
+  background: #262f38;
+  color: #fc7614;
+  padding: 8px 14px;
+  border-radius: 20px;
+  text-align: center;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.hidden {
+  display: none;
+}
+.footer {
+  position: fixed;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  text-align: center;
+  color: #7c8798;
+  font-size: 12px;
+}

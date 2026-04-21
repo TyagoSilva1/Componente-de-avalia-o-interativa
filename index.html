@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;700&display=swap" rel="stylesheet">
+
+  <title>Rating Component</title>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="card" id="rating-card">
+
+    <div class="icon">★</div>
+
+    <h2>How did we do?</h2>
+
+    <p>
+      Please let us know how we did with your support request.
+    </p>
+
+    <div class="rating">
+      <button>1</button>
+      <button>2</button>
+      <button>3</button>
+      <button>4</button>
+      <button>5</button>
+    </div>
+
+    <button class="submit">SUBMIT</button>
+
+  </div>
+
+  <div class="card hidden" id="thankyou-card">
+
+    <img src="./images/illustration-thank-you.svg" alt="thank you" />
+
+    <p class="result">
+      You selected <span id="selected"></span> out of 5
+    </p>
+
+    <h2>Thank you!</h2>
+
+  </div>
+
+</div>
+
+<footer class="footer">
+  Coded by Patrick
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
